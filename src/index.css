@@ -109,3 +109,48 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f8fafc;
+}
+
+.ticker {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #1e293b;
+  color: white;
+  padding: 1rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.search-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.75rem;
+}
+
+.search-bar button {
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+}
+
+.weather-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
